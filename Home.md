@@ -1,3 +1,0 @@
-## Technical Wiki
-
-#Linux
