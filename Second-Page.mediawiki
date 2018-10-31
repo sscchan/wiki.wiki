@@ -1,5 +1,0 @@
-XtraWiki
-
-<code>
-BlahBlah
-</code>
