@@ -1,2 +1,10 @@
+__TOC__
+
 === Automated Code Scanning Tools ===
 * [http://lcamtuf.coredump.cx/afl/ American Fuzzy Lop]
+* [https://www.owasp.org/index.php/OWASP_Dependency_Check OWASP Dependency Check] - Checks software dependencies for insecure libraries.
+
+=== Manual Code / System Review ===
+==== System Review ====
+===== nMap : Network Scanner=====
+<code>nmap -sS</code>
