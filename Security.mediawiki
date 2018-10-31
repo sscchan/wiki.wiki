@@ -1,10 +1,22 @@
 __TOC__
 
-=== Automated Code Scanning Tools ===
+== Automated Code Scanning Tools ==
 * [http://lcamtuf.coredump.cx/afl/ American Fuzzy Lop]
 * [https://www.owasp.org/index.php/OWASP_Dependency_Check OWASP Dependency Check] - Checks software dependencies for insecure libraries.
 
-=== Manual Code / System Review ===
-==== System Review ====
-===== nMap : Network Scanner=====
+* PACU AWS Exploitation Framework
+* BURP
+  Intruder 
+  Configure the payload
+  use github.com/fuzzdb-project payload for fuzzing attack
+
+* golismero.com - orchestrtator for fuzzing mechanism GPLv2
+
+== Manual Code / System Review ==
+=== System Review ===
+==== nMap : Network Scanner====
 <code>nmap -sS</code>
+==== netstat : List Host Open Ports ====
+<code>netstat -ap tcp | grep -i listen</code>
+==== tcpdump : Dump all TCP Traffic ====
+<code>sudo tcpdump -A -i all</code>
