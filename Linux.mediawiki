@@ -1,0 +1,8 @@
+=== Building, Installing and Downloading Packages ===
+==== Compiling ====
+* If a package requires its dependencies' <code>.h</code> header files for compilation, it is usually obtain by by fetching the package postfixed with <code>-devel</code>
+ #Fetch the development version of the package
+ sudo yum install libgphoto2
+
+ #Check where the newly installed package resides in the filesystem
+ rpm -ql libphoto2 #
