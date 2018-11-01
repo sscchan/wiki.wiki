@@ -1,3 +1,8 @@
+== Bash ==
+==== wget ====
+* Download file only if the file doesn't currently exist <code>-nc/--no-clobber</code>
+ wget -nc -O /file/location http://domain.com/youfile.png
+
 === Building, Installing and Downloading Packages ===
 ==== Compiling ====
 * If a package requires its dependencies' <code>.h</code> header files for compilation, it is usually obtain by by fetching the package postfixed with <code>-devel</code>
