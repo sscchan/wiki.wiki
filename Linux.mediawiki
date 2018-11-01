@@ -1,4 +1,12 @@
 == Bash ==
+=== symlink ===
+* Find out where symlink points to
+ #Single File
+ readlink ./YOURSYMLINKFILE
+
+ # Entire directory
+ ls -l
+
 === wget ===
  Options:
   -nc #Download file only if the file doesn't exist in the file system
