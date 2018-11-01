@@ -3,6 +3,13 @@
 * Download file only if the file doesn't currently exist <code>-nc/--no-clobber</code>
  wget -nc -O /file/location http://domain.com/youfile.png
 
+==== jq ====
+* JSON processing tool
+<code> 
+ -r # Use (r)aw output for interacting with non-JSON shell programs
+ -c # Compact, single line output per json
+</code>
+ 
 === Building, Installing and Downloading Packages ===
 ==== Compiling ====
 * If a package requires its dependencies' <code>.h</code> header files for compilation, it is usually obtain by by fetching the package postfixed with <code>-devel</code>
