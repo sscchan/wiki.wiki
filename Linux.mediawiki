@@ -5,4 +5,4 @@
  sudo yum install libgphoto2
 
  #Check where the newly installed package resides in the filesystem
- rpm -ql libphoto2 #
+ rpm -ql libphoto2
