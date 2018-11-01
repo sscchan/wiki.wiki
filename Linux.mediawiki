@@ -1,19 +1,22 @@
 == Bash ==
-==== wget ====
+=== wget ===
  Options:
   -nc #Download file only if the file doesn't exist in the file system
   -O #"Big Oh" - Download file to /file/location
  Examples:
    wget -nc -O /file/location http://domain.com/youfile.png
 
-==== jq ====
+=== jq ===
 *JSON processing tool
  Options:
   -r #Use (r)aw output for interacting with non-JSON shell programs</code>
   -c #Compact, single line output per json</code>
 
+==== Reference ====
+[https://stedolan.github.io/jq/manual/ jq Manual]
+
 == Building, Installing and Downloading Packages ==
-==== Compiling ====
+=== Compiling ===
 *If a package requires its dependencies' <code>.h</code> header files for compilation, it is usually obtain by by fetching the package postfixed with <code>-devel</code>
  #Fetch the development version of the package
  sudo yum install libgphoto2-devel
