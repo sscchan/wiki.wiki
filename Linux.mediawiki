@@ -7,9 +7,16 @@
  # Entire directory
  ls -l
 
+* Create / Change existing symlink
+ Options:
+  -f # Replace any existing link
+  -n # Link to folder
+ Example:
+  ln -sfn /new/link/path ./your_symlink_file
+
 === wget ===
  Options:
-  -nc #Download file only if the file doesn't exist in the file system
+  -nc # Download file only if the file doesn't exist in the file system
   -O #"Big Oh" - Download file to /file/location
  Examples:
    wget -nc -O /file/location http://domain.com/youfile.png
@@ -17,8 +24,8 @@
 === jq ===
 *JSON processing tool
  Options:
-  -r #Use (r)aw output for interacting with non-JSON shell programs</code>
-  -c #Compact, single line output per json</code>
+  -r # Use (r)aw output for interacting with non-JSON shell programs</code>
+  -c # Compact, single line output per json</code>
 
 ==== Reference ====
 [https://stedolan.github.io/jq/manual/ jq Manual]
