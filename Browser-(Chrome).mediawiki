@@ -8,3 +8,4 @@
 === Obtaining CSS Selector for an Element ===
 * [Chrome] Select an Element with the developer tool, <code>Right Click -> Copy -> Copy selector</code>
 * You can then use <code>document.selectQuery("YOUR_SELECTOR_HERE")</code> to access the element.
+ * Application: use the .style.PROPERTY to change style with bookmarklet
