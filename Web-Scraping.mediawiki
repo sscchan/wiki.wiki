@@ -1,6 +1,28 @@
 = Puppteer = 
 Puppeteer is a headless Chrome browser that helps with web-scraping.
 
+=== Setting Up ===
+You'll need to launch the browser as a first step, and 
+*<code>args: ['--no-sandbox', '--disable-setuid-sandbox']</code> needs to be supplied if no linux sandbox isprovided
+*optional parameters for enabling headless-ness and slowMo delay on each action for debugging 
+
+    let broswer;
+
+    if (DEBUG_MODE) {
+        browser = await puppeteer.launch({
+            args: ['--no-sandbox', '--disable-setuid-sandbox'],
+            headless: false,
+            slowMo: DEBUG_MODE_SLOW_MO
+          });
+    } else {
+        browser = await puppeteer.launch({
+            args: ['--no-sandbox', '--disable-setuid-sandbox'],
+            headless: true,
+            slowMo: 0
+          });
+    }
+
+
 === Click, Navigate and Wait for Page to Load ===
 To click on an element that navigates to another page, and wait until the new page finish loading:
 
