@@ -1,4 +1,8 @@
 == Bash ==
+=== Opening Files ===
+*Open a file (eg. .PNG) in the OS's preferred default app
+ xdg-open ./your_file_here.png
+
 === symlink ===
 * Find out where symlink points to
  #Single File
