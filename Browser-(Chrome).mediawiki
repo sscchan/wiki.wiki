@@ -1,7 +1,10 @@
 === Bookmarklet ===
 
-*Execute arbitrary Javascript with Bookmarklet, example:
+*Execute arbitrary Javascript with a bookmarklet, example:
 
  javascript:(function(){document.querySelector("#body > div.modal.macro-editor-modal.in > div").style.width = "auto"; document.querySelector("#body > div.modal.macro-editor-modal.in > div > div > div.modal-body > div > ul > li.macro-parameter.mandatory > textarea").style.height = (window.innerHeight - 500) + "px";}())
 </code>
 
+=== Obtaining CSS Selector for an Element ===
+* [Chrome] Select an Element with the developer tool, <code>Right Click -> Copy -> Copy selector</code>
+* You can then use <code>document.selectQuery("YOUR_SELECTOR_HERE")</code> to access the element.
