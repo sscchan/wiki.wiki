@@ -2,7 +2,19 @@
 Puppeteer is a headless Chrome browser that helps with web-scraping.
 
 === Click, Navigate and Wait for Page to Load ===
+To click on an element that navigates to another page, and wait until the new page finish loading:
 
+ await Promise.all([
+   page.waitForNavigation({waitUntil: 'load'}),
+   page.click('input#continue')
+ ]);
+
+=== page.evaluate() ===
+==== Returning Results ====
+*The return value of the lambda function containing the code to be evaluated within the page '''MUST BE SERIALIZABLE''', or else <code>null</code> will be returned
+
+==== logs ====
+<code>page.evaluate()</code> is executed within the headless browser, and all log messages are sent to the browser's console.
 If Chromium complains about not having a linux sandbox, use this dangerous non-sandboxed version:
 
 const browser = await puppeteer.launch({args: ['--no-sandbox', '--disable-setuid-sandbox']});
