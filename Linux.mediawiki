@@ -31,6 +31,16 @@
   -r # Use (r)aw output for interacting with non-JSON shell programs</code>
   -c # Compact, single line output per json</code>
 
+==== Piping jq output to bash ====
+*Set jq to with compact and raw output option, then output results as space delimited values, piping into a <code>while read</code>
+
+ jq -c -r '.[] | "\(.id) \(.photoURL)"' photo_database.json | 
+ while read id url; \
+   do wget -nc -O ./imgdb/$id.jpg $url; \
+ done
+
+
+
 ==== Reference ====
 [https://stedolan.github.io/jq/manual/ jq Manual]
 
