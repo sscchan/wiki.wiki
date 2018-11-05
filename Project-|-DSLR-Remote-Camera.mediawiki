@@ -1,0 +1,24 @@
+Interface with EOS
+GPhoto2
+
+
+Capture Images from Webcam
+https://davidwalsh.name/browser-camer
+
+
+If you are missing header file, try the -devel postfixed package
+sudo yum install libgphoto2-devel
+xpThen find out where the installed folders are located
+rpm -ql libphoto2-devel
+
+configure
+sudo make
+sudo make install
+
+== Setup ==
+If you get a <code>Could not claim the USB device</code> message, another process might be accessing it (esp. <code>/usr/libexec/gvfs-gphoto2-volume-monitor</code>). Check if this process exist by:
+ ps aux | gphoto
+ kill -9 (gvfs-gphoto2-volume-monitor's PID)
+
+=== Taking Photo ===
+ gphoto2 --capture-image-and-download
