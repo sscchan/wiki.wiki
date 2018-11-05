@@ -12,6 +12,14 @@
 ```
 ls -1 #(ONE)
 ```
+== grep ==
+* Grep "quiet mode" that doesn't write matches to STDOUT (but still have return code 0 for matches, useful for if statements:
+```
+if grep -q "NEEDLE" ./myheystack.txt; \
+then \
+  # Do something
+fi;
+```
 
 === symlink ===
 * Find out where symlink points to
