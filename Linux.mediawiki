@@ -35,6 +35,11 @@ ls -1 #ONE)
  Examples:
    wget -nc -O /file/location http://domain.com/youfile.png
 
+=== sed ===
+*Conduct multiple substitutions
+```
+sed -e 's/oldText/newText/g; s/moreOldText/moreNewText/g' ./myTextFile.txt
+```
 === jq ===
 *JSON processing tool
  Options:
