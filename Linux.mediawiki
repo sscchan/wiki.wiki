@@ -10,7 +10,7 @@
 === ls ===
 * List file names only
 ```
-ls -1 #ONE)
+ls -1 #(ONE)
 ```
 
 === symlink ===
