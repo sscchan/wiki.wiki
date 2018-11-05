@@ -1,3 +1,8 @@
+== Devices ==
+=== USB ===
+*List all currently connected USB device
+ lsusb
+
 == Bash ==
 === Opening Files ===
 *Open a file (eg. .PNG) in the OS's preferred default app
