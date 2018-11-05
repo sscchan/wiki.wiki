@@ -7,6 +7,11 @@
 === Opening Files ===
 *Open a file (eg. .PNG) in the OS's preferred default app
  xdg-open ./your_file_here.png
+=== ls ===
+* List file names only
+```
+ls -1 #ONE)
+```
 
 === symlink ===
 * Find out where symlink points to
