@@ -2,8 +2,7 @@
 This documents the project to control the Canon EOS400D camera from a linux system using the <code>gphoto2</code> CLI
 
 == Compilation / Instalation ==
-Capture Images from Webcam
-https://davidwalsh.name/browser-camer
+
 
 
  #If you are missing header file, try the -devel postfixed package
@@ -22,3 +21,7 @@ If you get a <code>Could not claim the USB device</code> message, another proces
 
 === Taking Photo ===
  gphoto2 --capture-image-and-download
+
+== References == 
+[https://davidwalsh.name/browser-camer Capture Images from Webcam]
+
