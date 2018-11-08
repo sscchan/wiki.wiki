@@ -12,7 +12,7 @@
 ```
 ls -1 #(ONE)
 ```
-== grep ==
+=== grep ===
 * Grep "quiet mode" that doesn't write matches to STDOUT (but still have return code 0 for matches, useful for if statements:
 ```
 if grep -q "NEEDLE" ./myheystack.txt; \
@@ -37,6 +37,12 @@ With delimiter other than tab
 ```
 cut -f 1 -d " " inputfile.txt
 ```
+
+=== redirects ===
+```
+cmd <(cmd1) <(cmd2)         
+```
+Redirect stdout of "cmd1" "cmd2" to two anonymous fifos, then pass both fifos as arguments to cmd 
 
 ==== Output Interpretation ====
 ```
