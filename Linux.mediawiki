@@ -31,7 +31,11 @@ diff file1.txt file2.txt
 === cut ===
 To extract only the first column for a text file:
 ```
-cut -f1 < inputfile.txt
+cut -f 1 < inputfile.txt
+```
+With delimiter other than tab
+```
+cut -f 1 -d " " inputfile.txt
 ```
 
 ==== Output Interpretation ====
