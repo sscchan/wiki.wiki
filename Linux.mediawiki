@@ -21,6 +21,25 @@ then \
 fi;
 ```
 
+=== diff ===
+Diff two files
+usage: 
+```
+diff file1.txt file2.txt
+```
+
+=== cut ===
+To extract only the first column for a text file:
+```
+cut -f1 < inputfile.txt
+```
+
+==== Output Interpretation ====
+```
+< - denotes lines in file1.txt
+> - denotes lines in file2.txt
+```
+
 === symlink ===
 * Find out where symlink points to
  #Single File
