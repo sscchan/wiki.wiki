@@ -82,7 +82,7 @@ sed -e 's/oldText/newText/g; s/moreOldText/moreNewText/g' ./myTextFile.txt
 *Untar
 ```
 tar -xvzf yourfile.tar.gz
-tar -xvzf yourfile.tar.gz -C /path/to/somedirectory
+tar -C /path/to/somedirectory -xvzf yourfile.tar.gz 
 ```
 *Tar
 ```
