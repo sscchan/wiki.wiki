@@ -90,6 +90,11 @@ tar -zcvf tar-archive-name.tar.gz source-folder-name
 ```
  -z: #use compression to create a zipped tar file
 
+=== zip ===
+* zip with password
+```
+zip -P password file.zip file
+```
 
 === jq ===
 *JSON processing tool
