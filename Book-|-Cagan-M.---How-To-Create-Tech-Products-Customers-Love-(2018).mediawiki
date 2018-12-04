@@ -1,6 +1,12 @@
+==Notes==
 ===Chapter 1 - Behind Every Great Product===
 * Product management role is distinct from the design, engineering, marketing or project manager roles.
 * A product team typically comprise of a product manager, 2-10 engineers and a product designer (if the product is user facing)
 
 ===Chapter 2 - Technology-Powered Products and Services===
+None
 
+===Chapter 3 - Startups: Getting to Product/Market Fit===
+* Startup - new product company that has yet to achieve product/market fit and is currently trying to come up with a product that can power a viable business.
+** Typically < 25 engineers (1 to 5 product teams), a co-founder as product manager.
+** Race to find a product fit before running out of money
