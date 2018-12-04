@@ -15,10 +15,20 @@ None
 * Growth-Stage Companies - company that has achieved product/market fit with the initial product, and is trying to grow and scale its core products and add adjacent products.
 ** Try to replicate earlier successes with new, adjacent products and services
 ** Typically 25 - several hundred engineers
-* Typical Challenges
+* Typical Challenges:
 ** Product team often complains they don't understand how they contribute to the larger goal.
 ** Marketing team often complains the old marketing strategy is no longer applicable to the new, adjacent products.
 ** Technical infrastructures are often at it's limit, and technical debt from the startup stage is impacting development.
 ** Startup style leadership and mechanism that is in place may fail to scale.
 
 ===Chapter 5 - Enterprise Companies: Consistent Product Innovation===
+* Enterprise Companies - Companies that successfully scaled.
+** Need for consistent product innovation to create new value for customers and their business.
+** Aims to optimize existing products (ie. value capture) and develop products to its full potential
+* Typical Challenges:
+** Over focused on leveraging existing value and brand created in the past
+** Numerous stakeholders working hard to protect core products, shutting down new initiative and ventures and putting in barriers for new ideas
+** Symptoms: diminished morale, lack of innovation, slow product launches
+** Lack of clear and compelling vision
+** Product team complains of lack of vision, empowerment, decision making friction and design by committee
+** Typical (not useful) mitigate strategies include acquisitions or setting up "innovation centers" to drive innovation.
