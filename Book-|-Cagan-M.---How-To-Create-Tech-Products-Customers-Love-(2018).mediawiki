@@ -12,12 +12,13 @@ None
 ** Race to find a product fit before running out of money
 
 ===Chapter 4 - Growth-Stage Companies: Scaling to Success===
-* Try to scale and grow existing core products
-* Try to replicate earlier successes with new, adjacent products and services
-* Typically 25 - several hundred engineers
-* Product team often complains they don't understand how they contribute to the larger goal.
-* Marketing team often complains the old marketing strategy is no longer applicable to the new, adjacent products.
-* Technical infrastructures are often at it's limit, and technical debt from the startup stage is impacting development.
-* Startup style leadership and mechanism that is in place may fail to scale.
+* Growth-Stage Companies - company that has achieved product/market fit with the initial product, and is trying to grow and scale its core products and add adjacent products.
+** Try to replicate earlier successes with new, adjacent products and services
+** Typically 25 - several hundred engineers
+* Typical Challenges
+** Product team often complains they don't understand how they contribute to the larger goal.
+** Marketing team often complains the old marketing strategy is no longer applicable to the new, adjacent products.
+** Technical infrastructures are often at it's limit, and technical debt from the startup stage is impacting development.
+** Startup style leadership and mechanism that is in place may fail to scale.
 
 ===Chapter 5 - Enterprise Companies: Consistent Product Innovation===
