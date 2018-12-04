@@ -1,0 +1,6 @@
+===Chapter 1 - Behind Every Great Product===
+* Product management role is distinct from the design, engineering, marketing or project manager roles.
+* A product team typically comprise of a product manager, 2-10 engineers and a product designer (if the product is user facing)
+
+===Chapter 2 - Technology-Powered Products and Services===
+
