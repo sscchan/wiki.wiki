@@ -8,5 +8,16 @@ None
 
 ===Chapter 3 - Startups: Getting to Product/Market Fit===
 * Startup - new product company that has yet to achieve product/market fit and is currently trying to come up with a product that can power a viable business.
-** Typically < 25 engineers (1 to 5 product teams), a co-founder as product manager.
+** Typically < 25 engineers (1 to 5 product teams), a co-founder as prodrowth-Stage Companies: uct manager.
 ** Race to find a product fit before running out of money
+
+===Chapter 4 - Growth-Stage Companies: Scaling to Success===
+* Try to scale and grow existing core products
+* Try to replicate earlier successes with new, adjacent products and services
+* Typically 25 - several hundred engineers
+* Product team often complains they don't understand how they contribute to the larger goal.
+* Marketing team often complains the old marketing strategy is no longer applicable to the new, adjacent products.
+* Technical infrastructures are often at it's limit, and technical debt from the startup stage is impacting development.
+* Startup style leadership and mechanism that is in place may fail to scale.
+
+===Chapter 5 - Enterprise Companies: Consistent Product Innovation===
