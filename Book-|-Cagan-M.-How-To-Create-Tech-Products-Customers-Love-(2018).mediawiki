@@ -32,3 +32,5 @@ None
 ** Lack of clear and compelling vision
 ** Product team complains of lack of vision, empowerment, decision making friction and design by committee
 ** Typical (not useful) mitigate strategies include acquisitions or setting up "innovation centers" to drive innovation.
+
+===Chapter 6 - The Root Causes of Failed Product Efforts===
