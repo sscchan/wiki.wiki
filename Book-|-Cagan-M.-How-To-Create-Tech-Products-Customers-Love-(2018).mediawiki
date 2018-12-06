@@ -47,3 +47,10 @@ Top Issues:
 # Product Roadmaps 
 ## issues is that at least half our ideas are not going to work (eg. customer don't want to use it, or we can't afford to build it due to complexity
 ## even if an idea works, it take multiple iterations to get to the stage of delivering business value ("time to money")
+# Requirements
+## in this typical product flow, gathering requirements at this stage is already too late for engineering and UX design to come in and provide value
+# Lack of Project Agileness
+## You're now only getting benefits of delivery agileness, not project agileness
+# Project centric process
+## Projects are about outputs and Products is about outcomes.
+# Customer Validation happens way too late
