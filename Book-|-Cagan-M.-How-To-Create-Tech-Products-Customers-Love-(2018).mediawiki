@@ -34,3 +34,16 @@ None
 ** Typical (not useful) mitigate strategies include acquisitions or setting up "innovation centers" to drive innovation.
 
 ===Chapter 6 - The Root Causes of Failed Product Efforts===
+===="Typical" Product Creation Process====
+Ideas->Business Case->Roadmap->Requirements->Design->Test->Deploy
+
+Top Issues:
+1. Sales or Stakeholder driven product ideas 
+11. are typically not good source of best product ideas
+11. make team feels less empowered, as they just implement someone else's ideas
+1. Business case
+11. You won't know the revenue at this stage, especially when revenue depends on how good the product turn out
+11. You won't know the cost at this stage, since you don't have a solution yet
+1. Product Roadmaps 
+11. issues is that at least half our ideas are not going to work (eg. customer don't want to use it, or we can't afford to build it due to complexity
+11. even if an idea works, it take multiple iterations to get to the stage of delivering business value ("time to money")
