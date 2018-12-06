@@ -56,7 +56,7 @@ Top Issues:
 # Customer Validation happens way too late
 
 ===Chapter 7 - Beyond Lean and Agile===
-*Princiles
+*Principles
 **Risks are tackled up front, prior to deciding to build instead of at the end
 *** value risk (customer not buying the product)
 *** usability risk (customer not able to figure out how to use it)
