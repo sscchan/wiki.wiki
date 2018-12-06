@@ -54,3 +54,13 @@ Top Issues:
 # Project centric process
 ## Projects are about outputs and Products is about outcomes.
 # Customer Validation happens way too late
+
+===Chapter 7 - Beyond Lean and Agile===
+*Princiles
+**Risks are tackled up front, prior to deciding to build instead of at the end
+*** value risk (customer not buying the product)
+*** usability risk (customer not able to figure out how to use it)
+*** feasibility risk (engineers not able to build it)
+*** business viability risk (product not fitting with core business - sales, marketing, finance, legal, etc)
+** Products are defined and designed collaboratively, involving product, design and engineering working side by side to come up with a solution.
+** Product is about solving problems, not implementing features, it's about business results
