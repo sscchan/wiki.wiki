@@ -1,7 +1,10 @@
 __TOC__
 == Threat Modelling ==
 
-=== References ===
+=== STRIDE-per-Element ===
+Elements are External Entity, Processes, Data Flow and Data Stores
+
+In this methodology, Elements are victims of attack. Each Elements are considered one-by-one, then the STRIDE category of threats are considered.
 
 == Attack Libraries ==
 * [https://capec.mitre.org/ CAPEC Attack Library / Database] 
