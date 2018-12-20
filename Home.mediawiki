@@ -2,4 +2,4 @@ __TOC__
 
 == Documentation Tools ==
 * [https://www.draw.io/ DrawIO] Generic Diagram Drawing Tool
-* [http://www.plantuml.com/plantuml] Plant UML Software System Diagram Drawing Tool
+* [http://www.plantuml.com/plantuml PlantUML] Plant UML Software System Diagram Drawing Tool
