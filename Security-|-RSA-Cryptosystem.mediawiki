@@ -1,2 +1,9 @@
+
+===General==
+Public key cryptosystem relies on mathematical calculations that are relatively easy to do but hard to reverse without additional information (the private key)
+
+RSA is a public key cryptosystem. It is the combination of the last names of the paper's authors. 
+
+
 ===Reference===
 [https://people.csail.mit.edu/rivest/Rsapaper.pdf Rivest, Shamir & Adleman (1977) "A method for obtaining digitial signatures and public-key cryptosystems"] (Original Paper)
