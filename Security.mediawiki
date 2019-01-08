@@ -110,5 +110,5 @@ In this methodology, Elements are victims of attack. Each Elements are considere
 <code>netstat -ap tcp | grep -i listen</code>
 ==== tcpdump : Dump all TCP Traffic ====
 <code>sudo tcpdump -A -i all</code>
-* -i <network interface here>
- * Use <code>ip link show</code> to determine what interface is available
+* -i [network_interface_name]
+* Use <code>ip link show</code> to determine what interface is available
