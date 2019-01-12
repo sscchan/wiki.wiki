@@ -16,8 +16,8 @@
  #HackyNewYear, @civitech
 
 == Sponsors ==
-* [https://www.avalara.com/us/en/index.html Avalara] (tax software)
-* [https://www.tylertech.com/ Tyler Technologies] (public sector software solutions)
+* [https://www.avalara.com/us/en/index.html Avalara] (tax software - 100 engineering position opens)
+* [https://www.tylertech.com/ Tyler Technologies] (public sector software solutions )
 
 == References ==
 [https://www.eventbrite.com/e/hacky-new-year-tickets-52740707877 Eventbrite Event]
