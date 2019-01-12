@@ -28,8 +28,26 @@
 ** Query tool for Parents, School, Staff together, collect data and assess a child's likeihood for violence
 ** Data driven intervention service
 ** Requirement: Web scraping, tech extraction (NLP), marketing, Azure
-*
-**
+* Contextual Dataset
+** How do we contextualize tax collection at every level of government in a standardized way
+** Req: Frontend / Backend? (not very specific)
+* Open Source Ecology
+** see "factored e-farm"
+** Platform for open source industrial machines
+** Requirement: ???
+* Seattle VolunTech
+** DemocracyLab for Immigrants & Communities Non Profit Organization 
+** Req: Java/Spring backend, Frontend
+*Hatorade
+** Real time streaming ?
+** Anti-bot real time?
+** Req: Frontend, emberscript
+*eLiberate
+**Allows non profits groups to online deliberation (integrates to existing system)
+**Working on refactoring codebase
+**Working for interface help
+**Frontend: Node, JS, Meteour
+
 
 == Social Media Tags == 
  #HackyNewYear, @civitech
