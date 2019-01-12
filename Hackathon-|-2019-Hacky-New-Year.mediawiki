@@ -1,5 +1,11 @@
 == Brief ==
 
+== Co-organizers ==
+* OpenSeattle | Code for America
+* Seattle Tech for Good (formerly net square / tech soup)
+** Search for it at meetup.com
+** Will start workshop to support hackathon in the near future
+
 
 == Projects ==
 
@@ -9,3 +15,5 @@
 
 == References ==
 [https://www.eventbrite.com/e/hacky-new-year-tickets-52740707877 Eventbrite Event]
+
+== Contacts ==
