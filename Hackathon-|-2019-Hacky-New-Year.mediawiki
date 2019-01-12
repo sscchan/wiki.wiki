@@ -6,8 +6,14 @@
 ** Search for it at meetup.com
 ** Will start workshop to support hackathon in the near future
 
+== Schedules ==
+*9:30 Start
+*4:30 Presentation
 
 == Projects ==
+
+== Social Media Tags == 
+ #HackyNewYear, @civitech
 
 == Sponsors ==
 * [https://www.avalara.com/us/en/index.html Avalara] (tax software)
