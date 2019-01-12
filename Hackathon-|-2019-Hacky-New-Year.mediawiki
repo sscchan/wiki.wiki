@@ -11,12 +11,14 @@
 *4:30 Presentation
 
 == Projects ==
-*
-**
-*
-**
-*
-**
+*Skill Buddy
+** Mobile App - Teach skill to someone else in exchange with getting taught something else
+** Require: Designer, Devs, Business Models
+*Pinion 
+** Vote of anything your reprensative is currently working (local, state, fed) (Tinder for Politics / Wikipedia for Politics)
+** Require: UX / Communication Space: Constructive Dialogue feature around political topics
+*DemocracyLab
+** Match skill volunteers to Civic Tech
 *
 **
 *
