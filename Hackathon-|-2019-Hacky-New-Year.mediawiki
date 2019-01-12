@@ -22,8 +22,8 @@
 *
 **
 *
-**
 *
+**
 **
 
 == Social Media Tags == 
@@ -37,3 +37,13 @@
 [https://www.eventbrite.com/e/hacky-new-year-tickets-52740707877 Eventbrite Event]
 
 == Contacts ==
+
+== Future Hackathon ==
+*St. Hack-trick's Day (2019-03-16)
+
+== Misc ==
+=== Team Roles ===
+* 1 Scribe
+* 1 Timer
+* 1 Person to Locate Scrum Master
+* 1 Kanban Board
