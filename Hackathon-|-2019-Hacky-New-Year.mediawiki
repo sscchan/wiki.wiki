@@ -19,13 +19,16 @@
 ** Require: UX / Communication Space: Constructive Dialogue feature around political topics
 *DemocracyLab
 ** Match skill volunteers to Civic Tech
+** Require: Designers, Developer (Djanggo, python, react)
+* Broadband Assessment Tool
+** Assessment tool for a community's broadband needs
+** Got User Study done alread
+** FrontEnd Designer, a little bit of data structures, and display of feedback
+* No School Violence
+** Query tool for Parents, School, Staff together, collect data and assess a child's likeihood for violence
+** Data driven intervention service
+** Requirement: Web scraping, tech extraction (NLP), marketing, Azure
 *
-**
-*
-**
-*
-*
-**
 **
 
 == Social Media Tags == 
