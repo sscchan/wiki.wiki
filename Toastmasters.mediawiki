@@ -7,7 +7,20 @@
 #End - make it clear that the speech is completed.
 
 Tell
-#Express an opinion
-- State the opinion, and supply supporting points / evidence
-#Address cause and effect
- - 
+4 Strategies
+#Opinions: Express an opinion
+#*State the opinion, and supply supporting points / evidence
+#Cause & Effects: Address cause and effect
+#Components: Break the topic into components
+#* eg. Scrum: what I did yesterday, what am I going to do today, and blockers
+#* eg. What's for lunch? Location, type of food, etc
+#Chronological, past, present, future 
+
+
+Whatever you do ...
+#Be Confident
+#*You're providing an answer
+#Be Brief
+#*Think about how you keep it brief
+#Be Sincere
+#*Insincerity comes through
