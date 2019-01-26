@@ -110,6 +110,10 @@ zip -P password file.zip file
    do wget -nc -O ./imgdb/$id.jpg $url; \
  done
 
+==== Saving jq modification in-place ====
+*Pipe to the <code>sponge</code> utility 
+ jq '. += {"my_new_field": "my_new_vallue"}' target_file.json | sponge target_file.json
+
 ==== Reference ====
 [https://stedolan.github.io/jq/manual/ jq Manual]
 
