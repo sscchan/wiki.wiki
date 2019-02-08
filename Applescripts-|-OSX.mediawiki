@@ -1,0 +1,17 @@
+==Introduction==
+==Adding new Hotkeys==
+#Open Automator
+##Create New "Service"
+##Set ```Service receives``` to "no input" and "any application"
+##Set ```Actions``` to "Run AppleScript"
+#Write the new Service's AppleScript
+#Open System Preferences->Keyboard->Shortcuts->Services
+##Select your new service in the list and associate with keyboard shortcut
+
+====Auto Insert Date====
+```
+tell application "System Events"
+	keystroke ¬
+		((do shell script "date +'%F %H%M'") as text) & " "
+end tell
+```
