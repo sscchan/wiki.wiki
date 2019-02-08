@@ -2,8 +2,8 @@
 ==Adding new Hotkeys==
 #Open Automator
 ##Create New "Service"
-##Set ```Service receives``` to "no input" and "any application"
-##Set ```Actions``` to "Run AppleScript"
+##Set "Service receives" to "no input" and "any application"
+##Set "Actions" to "Run AppleScript"
 #Write the new Service's AppleScript
 #Open System Preferences->Keyboard->Shortcuts->Services
 ##Select your new service in the list and associate with keyboard shortcut
