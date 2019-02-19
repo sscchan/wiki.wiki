@@ -69,14 +69,24 @@ Top Issues:
 Product consists of its functionality (features), technology used, user experience design, monetization approach and user/customer acquisition mechanisms.
 * Continuous Discovery and Delivery
 ** There are two high level activity in product teams:
-** Product Discovery (what's to be built)
-*** Results in a validated product backlog
-*** Answers the following questions:
-**** Will the user buy or use this?
-**** Can the user figure out how to use this?
-**** Can our engineers build this?
-**** Can our stakeholder support this?
-*** Prototypes
-**** Used for learning quickly and cheaply 
-**** Should be at least an order of magnitude cheaper than the actual product.
-** Product Delivery to Market
+* Product Discovery (what's to be built)
+** Results in a validated product backlog
+** Answers the following questions:
+*** Will the user buy or use this?
+*** Can the user figure out how to use this?
+*** Can our engineers build this?
+*** Can our stakeholder support this?
+* Prototypes
+** Used for learning quickly and cheaply 
+** Should be at least an order of magnitude cheaper than the actual product.
+* Product Delivery
+** Includes the required scale, performance, reliability, fault tolerance, security, privacy, internationalization and localization.
+* Product/Market Fit 
+** is the smallest possible product that meets the needs of a specific market of customers
+* Product Vision 
+** is the longer-term objective of this product (2-10 years horizon)
+* MVP
+** If built as a product, will require substantial effort
+** If built as a prototype, will enable much faster product discovery / learning 
+
+===Chapter 9 - Key Concepts===
