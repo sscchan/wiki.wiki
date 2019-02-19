@@ -64,3 +64,10 @@ Top Issues:
 *** business viability risk (product not fitting with core business - sales, marketing, finance, legal, etc)
 ** Products are defined and designed collaboratively, involving product, design and engineering working side by side to come up with a solution.
 ** Product is about solving problems, not implementing features, it's about business results
+
+===Chapter 8 - Key Concepts===
+*** Product consists of its functionality (features), technology used, user experience design, monetization approach and user/customer acquisition mechanisms.
+* Continuous Discovery and Delivery
+** There are two high level activity in product teams:
+** Product Discovery (what's to be built)
+** Product Delivery to Market
