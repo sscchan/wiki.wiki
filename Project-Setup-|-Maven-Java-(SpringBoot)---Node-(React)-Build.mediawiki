@@ -1,1 +1,40 @@
-Testing
+== Introduction ==
+This wiki outlines the Maven build script needed for building, packaging and deploying projects with Java (SpringBoot) backend and Node transpiled frontend.
+
+=== SprintBoot Java Backend ===
+Use the [https://start.spring.io/ Spring Initalizr] to create boiler plate folder structure and basic Maven POM XML file.
+
+See [https://maven.apache.org/guides/mini/guide-naming-conventions.html for guide to naming conventions]
+
+==== Directory Structure ====
+The directory structure for a group name of ```domain.name.your.of.reverse``` and an artifactId of ```nameofyourjar``` should look like the following:
+
+```
+.
+├── mvnw
+├── mvnw.cmd
+├── pom.xml
+└── src
+    ├── main
+    │   ├── java
+    │   │   └── domain
+    │   │       └── name
+    │   │           └── your
+    │   │               └── of
+    │   │                   └── reverse
+    │   │                       └── nameofyourjar
+    │   │                           └── NameofyourjarApplication.java
+    │   └── resources
+    │       └── application.properties
+    └── test
+        └── java
+            └── domain
+                └── name
+                    └── your
+                        └── of
+                            └── reverse
+                                └── nameofyourjar
+                                    └── NameofyourjarApplicationTests.java
+```
+
+=== Maven (Project Object Model) pom.xml ===
