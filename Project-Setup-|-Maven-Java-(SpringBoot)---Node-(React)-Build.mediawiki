@@ -1,12 +1,12 @@
 == Introduction ==
 This wiki outlines the Maven build script needed for building, packaging and deploying projects with Java (SpringBoot) backend and Node transpiled frontend.
 
-=== SprintBoot Java Backend ===
+== SprintBoot Java Backend ==
 Use the [https://start.spring.io/ Spring Initalizr] to create boiler plate folder structure and basic Maven POM XML file.
 
 See [https://maven.apache.org/guides/mini/guide-naming-conventions.html for guide to naming conventions]
 
-==== Directory Structure ====
+=== Directory Structure ===
 The directory structure for a group name of <code>domain.name.your.of.reverse</code> and an artifactId of <code>nameofyourjar</code> should look like the following:
 
 ```
@@ -37,8 +37,8 @@ The directory structure for a group name of <code>domain.name.your.of.reverse</c
                                     └── NameofyourjarApplicationTests.java
 ```
 
-=== Maven (Project Object Model) pom.xml ===
-==== Barebones ====
+== Maven (Project Object Model) pom.xml ==
+=== Barebones ===
 The barebones pom.xml should look like the block below:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -100,6 +100,8 @@ The barebones pom.xml should look like the block below:
     <groupId>domain.name.your.of.reverse</groupId>
     <artifactId>nameofyourjar</artifactId>
     <version>0.0.1-SNAPSHOT</version>
+    <!-- Package to WAR instead of JAR -->
+    <packaging>war</packaging>
     <name>nameofyourjar</name>
     <description>Demo project for Spring Boot</description>
 
@@ -215,5 +217,11 @@ The barebones pom.xml should look like the block below:
         </plugins>
     </build>
 </project>
-
 ```
+
+== Building & Run Maven Projects ==
+To build Maven projects, navigate to the directory where pom.xml exists:
+*Install Dependencies: <code>mvn install</code>
+*Build Packages + Generate JAR: <code>mvn package</code>
+*Running Server: <code>java -jar ./target/NAME_OF_YOUR_JAR-VERSION_NUMBER.war</code>
+*Deploy to Heroku: <code>mvn clean heroku:deploy</code>
