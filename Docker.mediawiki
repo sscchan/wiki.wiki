@@ -1,1 +1,13 @@
 Docker
+------
+
+docker run -i -t -d -p 80:80 <image_name>:latest /bin/bash
+ * -i keep STDIN open even in detached mode
+ * -t uses pseudo tty
+ * -d run in detached mode (returns immediately and print container ID)
+ * -p port mapping
+
+Note on detached mode:
+* containers started in detached mode exit when the root process used to run the container exits
+
+docker exec -i -t container_name /bin/bash
