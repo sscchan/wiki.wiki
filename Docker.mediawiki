@@ -20,3 +20,6 @@ Note on detached mode:
 
 
 docker exec -i -t container_name /bin/bash
+
+=== Postgres Container ===
+docker run --name postgres_test -d -p 5432:5432 -e POSTGRES_PASSWORD=myPassword postgres:alpine
