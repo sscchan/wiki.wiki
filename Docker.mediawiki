@@ -31,3 +31,9 @@ Connect with psql on the host (and type in the POSTGRES_PASSWORD specified above
 ```
 psql host=0.0.0.0 --port=5432 --user=postgres
 ```
+
+===== Installing psql on OSX without Postgres =====
+```
+brew install libpq #keg-only, so set PATH or create symlink like so:
+ln -s /usr/local/Cellar/libpq/<VERSION.NUMBER>/bin/psql /usr/local/bin/psql
+```
