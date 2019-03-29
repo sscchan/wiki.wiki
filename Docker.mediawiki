@@ -1,13 +1,22 @@
-Docker
-------
+== Docker ==
 
-docker run -i -t -d -p 80:80 <image_name>:latest /bin/bash
+=== Docker Run ===
+Docker run creates a container based on a specified docker image.
+
+docker run -i -t -d -p 80:80 --name <your_container_name> <image_name>:latest /bin/bash
  * -i keep STDIN open even in detached mode
  * -t uses pseudo tty
  * -d run in detached mode (returns immediately and print container ID)
- * -p port mapping
+ * -p port mapping [optional]
+ * --name name of the container [optional]
+
+e.g. Running a container based on the AlpineLinux3.9 image with a custom name of "my_very_own_container"
+```
+docker run -it -d --name my_very_own_container alpine:3.9 /bin/sh
+```
 
 Note on detached mode:
-* containers started in detached mode exit when the root process used to run the container exits
+* containers started in detached mode exit when the root process used to run the container exits. As such, the command you run must be in the foreground and not run in the background.
+
 
 docker exec -i -t container_name /bin/bash
