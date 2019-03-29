@@ -22,4 +22,12 @@ Note on detached mode:
 docker exec -i -t container_name /bin/bash
 
 === Postgres Container ===
+Run the container:
+```
 docker run --name postgres_test -d -p 5432:5432 -e POSTGRES_PASSWORD=myPassword postgres:alpine
+```
+
+Connect with psql on the host (and type in the POSTGRES_PASSWORD specified above:
+```
+psql host=0.0.0.0 --port=5432 --user=postgres
+```
