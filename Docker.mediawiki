@@ -3,11 +3,12 @@
 === Docker Run ===
 Docker run creates a container based on a specified docker image.
 
-docker run -i -t -d -p 80:80 --name <your_container_name> <image_name>:latest /bin/bash
+docker run -i -t -d -p 80:80 -v -v </host/directory>:</container/directory> --name <your_container_name> <image_name>:latest /bin/bash
  * -i keep STDIN open even in detached mode
  * -t uses pseudo tty
  * -d run in detached mode (returns immediately and print container ID)
  * -p port mapping [optional]
+ * -v mount host directory to container directory\
  * --name name of the container [optional]
 
 e.g. Running a container based on the AlpineLinux3.9 image with a custom name of "my_very_own_container"
