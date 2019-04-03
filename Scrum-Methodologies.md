@@ -38,6 +38,8 @@ https://scrumguides.org/scrum-guide.html
 ## Artifact Transparency
 ### Definition of "Done"
 * If "Done" for an increment is not a convention of the development organization, the Development Team of the Scrum Team must define a definition of "Done" appropriate for the product.
+& Any one product or system should have a definition of "Done" that is a standard for any work done on it.
+* The purpose of each Sprint is to deliver Increments of potentially releasable functionality that adhere to the Scrum Team’s current definition of "Done".
 
 ## Notes
 * Those performing the work and those inspecting the resulting increment must share a common definition of "Done".
