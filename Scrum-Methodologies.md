@@ -15,6 +15,12 @@ https://scrumguides.org/scrum-guide.html
     * Cross-functional teams have all competencies needed to accomplish the work without depending on others not part of the team. 
 
 ### Product Owner
+* The Product Owner is the sole person accountable for managing the Product Backlog, this includes:
+* Clearly expressing Product Backlog items
+* Ordering the items in the Product Backlog to best achieve goals and missions
+* Optimizing the value of the work the Development Team performs
+* Ensuring that the Product Backlog is visible, transparent, and clear to all, and shows what the Scrum Team will work on next;
+* Ensuring the Development Team understands items in the Product Backlog to the level needed.
 
 ### Development Team
 * Consists of professionals who do the work of delivering a potentially releasable Increment of "Done" product at the end of each Sprint.
@@ -22,6 +28,16 @@ https://scrumguides.org/scrum-guide.html
 * Scrum recognizes no sub-teams in the Development Team
 * Individual Development Team members may have specialized skills and areas of focus, but accountability belongs to the Development Team as a whole.
 
+## Scrum Events
+### The Sprint
+### Sprint Planning
+### Daily Scrum
+### Sprint Review
+### Sprint Retrospective
+
+## Artifact Transparency
+### Definition of "Done"
+* If "Done" for an increment is not a convention of the development organization, the Development Team of the Scrum Team must define a definition of "Done" appropriate for the product.
 
 ## Notes
 * Those performing the work and those inspecting the resulting increment must share a common definition of "Done".
