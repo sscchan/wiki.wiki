@@ -30,8 +30,12 @@ https://scrumguides.org/scrum-guide.html
 
 ## Scrum Events
 ### The Sprint
-#### What it the task cannot deliver incremental end-user value within the Sprint timebox?
+#### What if the task cannot deliver incremental end-user value within the Sprint timebox?
 * Split the Epic up into something that's small enough to get feedback (from stakeholders) quickly
+* Split the Epic up into discrete, testable components.
+#### What if the task doesn't deliver end-user value?
+* Consider who the end-users are, they can be Developers (the team). This can then be framed as a Developer Story
+
 ### Sprint Planning
 ### Daily Scrum
 ### Sprint Review
