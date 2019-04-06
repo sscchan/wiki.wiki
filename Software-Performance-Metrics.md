@@ -14,6 +14,9 @@ Depending on application, there might be multiple service level expectations. Ex
     * P99.9 < 500ms
     * P100 < 2000ms
 
+#### Load Testing for Data Collection ####
+Most service level expectation is under the condition of completely random, uncoordinated nature of real-world traffic. Load testing should not use "ideal" conditions of regular, coordinated requests.
+
 
 #### Reference ####
 [How Not to Measure Latency](https://www.azul.com/files/HowNotToMeasureLatency_LLSummit_NYC_12Nov2013.pdf)
