@@ -1,5 +1,5 @@
 ### Latency ###
-#### Measure Latency & Coordinated Omission ####
+#### Measure Latency ####
 Latency measurements typically looks like this:
 ```
 function myOperation() {
@@ -16,6 +16,9 @@ function myOperation() {
 ```
 The latency is measured between the timing window, but if the JVM stall before entering the timing window, the latency measurement will be different to the "actual" latency due to the stalling occurring before the measurement window.
 
+##### Coordinated Omission #####
+Coordinated omission is the situation where for a latency measurement exercise, the load generator waits for a stalled server response before sending out another.
+> Suppose our test tool sends 10 requests/sec and our system process each request within 1 millisecond, but after sometime say our system stalls for 10 seconds (for sake of simplicity say due to garbage collection), during this  '10 seconds stall' time our test tool has only send one request, as it is also stalled waiting for the response. This long operation has only been recorded once. But  in actuality during this 10 sec stall the system would have delayed 10 req/sec x 10 sec = 100 requests, but this was not recorded by the testing tool as the testing tool was waiting for the first request.
 
 ##### JVM Stalling #####
 JVM may stall during garbage collection of "tenured" long lived objects, with the duration of the stalling proportion to the size of the collection of tenured objects.
