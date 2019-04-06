@@ -1,5 +1,21 @@
 ### Latency ###
 #### Measure Latency & Coordinated Omission ####
+Latency measurements typically looks like this:
+```
+function myOperation() {
+   long startTime = system.time();
+
+   try {
+     doSomeUsefulStuff();
+   } 
+   finally {
+     endTime = system.time() - startTime;
+     metric.log(endTime);
+   }
+}
+```
+
+
 ##### JVM Stalling #####
 JVM may stall during garbage collection of "tenured" long lived objects, with the duration of the stalling proportion to the size of the collection of tenured objects.
 
@@ -8,6 +24,7 @@ Approximate GC Stall Time (JVM Heap vs Time):
 * 4 GB : 30 sec
 * 10 GB : 90 sec
 
+Since GC behavior of JVM is not deterministic (nor controllable), you'll have situation where GC operations takes longer the bigger the heap allocated for the JVM.
 
 #### Establishing Requirements ####
 Depending on application, there might be multiple service level expectations. Example for 
