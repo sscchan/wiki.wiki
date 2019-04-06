@@ -47,6 +47,11 @@ Depending on application, there might be multiple service level expectations. Ex
     * P99.9 < 500ms
     * P100 < 2000ms
 
+###### Mitigation Strategies ######
+There several strategies to keep stalling time to a minimum:
+* Use JVM with reasonable heap allocated (2 to 3 GB), and spin up more JVM to serve the design traffic
+* Allocate enough heap so that JVM never needs to GC tenured objects over the critical period of the application. e.g. Trading Software allocated enough heap to not need GC over the open trading window. Then JVM are restarted at the end of the trading day.
+
 #### Load Testing for Data Collection ####
 Most service level expectation is under the condition of completely random, uncoordinated nature of real-world traffic. Load testing should not use "ideal" conditions of regular, coordinated requests.
 
