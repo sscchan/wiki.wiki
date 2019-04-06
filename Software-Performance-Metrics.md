@@ -14,6 +14,7 @@ function myOperation() {
    }
 }
 ```
+The latency is measured between the timing window, but if the JVM stall before entering the timing window, the latency measurement will be different to the "actual" latency due to the stalling occurring before the measurement window.
 
 
 ##### JVM Stalling #####
