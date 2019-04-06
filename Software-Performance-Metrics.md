@@ -23,6 +23,8 @@ Coordinated omission is the situation where for a latency measurement exercise, 
 ##### JVM Stalling #####
 JVM may stall during garbage collection of "tenured" long lived objects, with the duration of the stalling proportion to the size of the collection of tenured objects.
 
+![Java Heap Allocation Diagram](https://user-images.githubusercontent.com/22364805/43820188-ba29f744-9b0f-11e8-9583-f42da2d5add8.png)
+
 Approximate GC Stall Time (JVM Heap vs Time):
 * 2 GB : 15 sec
 * 4 GB : 30 sec
