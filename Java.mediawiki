@@ -7,6 +7,10 @@
 
 [https://google.github.io/styleguide/javaguide.html Google Java Style Guide]
 
+=== Basics ===
+==== System.out.printf() ====
+* Use '''%n''' instead of '''\n''' print out platform specific new line
+
 ===Concurrent Programming===
 ====Parallel Stream====
 Use parallelStream() instead of stream() to a collection of objects.
