@@ -10,7 +10,7 @@
 ===Concurrent Programming===
 ====Parallel Stream====
 Allows parallel execution of tasks.
-WARNING: Default implementation uses a `ForkJoinPool.commonPool` where ALL parallelStreams are executed. The default number of thread is NUMBER_OF_CPU - 1. The use of this common pool means that if the threads are all blocked due to one very slow-to-complete thread, your ENTIRE application's parallelStream will be blocked because there are no free threads in the common thread pool.
+WARNING: Default implementation uses a <code>ForkJoinPool.commonPool</code> where ALL parallelStreams are executed. The default number of thread is <code>NUMBER_OF_CPU - 1</code>. The use of this common pool means that if the threads are all blocked due to one very slow-to-complete thread, your ENTIRE application's parallelStream will be blocked because there are no free threads in the common thread pool.
 
 Standard Example:
 ```
