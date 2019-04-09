@@ -31,3 +31,16 @@ forkJoinPool.shutdown();
 ```
 
 ====Completable Future====
+...
+
+====ThreadLocal====
+ThreadLocal allows storage of variables that are scoped to the current thread. 
+
+'''WARNING'''
+* Most containers (such as tomcat) reuses threads in a threadpool, meaning that any leftover ThreadLocals will accumulate as the thread scope never terminates.
+* Some libraries expect a clean thread, and leftover objects inside ThreadLocal may cause undefined behavior.
+
+'''`Mitigation''':
+* use <code>ThreadLocal.remove()</code> when the variables are not needed anymore.
+* implement a <code>clean()</code> function for cleanup, expecting clients the call it after work is completed.
+
