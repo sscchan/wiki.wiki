@@ -1,3 +1,5 @@
+===Study Guides===
+[ocpj8.javastudyguide.com OCPJ Java Study Guide]
 
 ===Coding Coventions===
 
