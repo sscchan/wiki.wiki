@@ -5,3 +5,5 @@
   * Focus of supply chain management is upon the management of relationships in order to achieve a more profitable outcome for all parties in the chain.
 
 * **Supply chain** is a network of connected and interdependent organization mutually and co-operatively working together to control, mange, and improve the flow of materials and information from suppliers to end users.
+
+Ex
