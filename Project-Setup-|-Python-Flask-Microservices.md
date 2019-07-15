@@ -23,9 +23,14 @@ CORS(app)
 def hello_world():
     return 'Hello, World!'
 
-# Example
-@app.route('/user/<string:user_id>', methods=["GET"])
+# Examples 
+@app.route('/user/<string:user_id>', methods=["GET","POST"])
 def get_user(user_id):
+    # Request JSON Payload
+    print(request.json)
+    # Request Query String Payload
+    print(request.args
     return database_dao.get_user(user_id)
 ```
-8.
+8. Run the flask server with ```export FLASK_APP=main.py; flask run```
+
