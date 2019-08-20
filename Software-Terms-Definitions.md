@@ -1,3 +1,9 @@
+* An **expression** An expression in a programming language is a combination of one or more explicit values, constants, variables, operators and functions that the programming language interprets and computes to produce another value.
+  * `1+1`, `sumOf(1,2,3)` are expressions
+  * expression is every part of code that returns value, `2*3` is an expression in another expression `sumOf(1, 2*3)`
+  
+* A statement is the smallest standalone element of an imperative programming language that expresses some action to be carried out.
+
 * A **type** summarizes the common features of a set of objects with the same characteristics. We may say that a type is an abstract interface that specifies how an object can be used.
 
 * A **class** represents an implementation of the type. It is a concrete data structure and collection of methods.
