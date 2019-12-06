@@ -46,7 +46,8 @@ Primary audience of these events are senior support personnel and development en
 
 ## Java Logging
 ### Optional Logging (for MDC context)
-
+ * For Log4J (v1) - bake MDC prefix into value, e.g. `MDC.put("userId", "userId=aaa-bbb-ccc")` 
+ * For Log4J (v2) - use `#notEmpty` in pattern ([ref](https://logging.apache.org/log4j/2.x/manual/layouts.html#VariablesNotEmpty))
 
 # Reference
 [Open Daylight Wiki - Logging Best Practice](https://wiki.opendaylight.org/view/BestPractices/Logging_Best_Practices)
