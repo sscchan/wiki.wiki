@@ -44,6 +44,10 @@ Placement, amount and contents of these events is completely at the description 
 
 Primary audience of these events are senior support personnel and development engineers diagnosing operational irregularities which relate directly to code structure, mainly offline after being captured on a live system.
 
+## Java Logging
+### Optional Logging (for MDC context)
+
+
 # Reference
 [Open Daylight Wiki - Logging Best Practice](https://wiki.opendaylight.org/view/BestPractices/Logging_Best_Practices)
 
