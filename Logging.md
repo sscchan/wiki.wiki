@@ -46,3 +46,5 @@ Primary audience of these events are senior support personnel and development en
 
 # Reference
 [Open Daylight Wiki - Logging Best Practice](https://wiki.opendaylight.org/view/BestPractices/Logging_Best_Practices)
+
+[Loggly Java Logging Basics](https://www.loggly.com/ultimate-guide/java-logging-basics/)
