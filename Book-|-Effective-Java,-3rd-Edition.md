@@ -1,4 +1,4 @@
-## Chapter 7: Lambdas
+## Chapter 7: Lambdas & Streams
 ### 42: Prefer Lambda to Anonymous Classes
 Use Lambda:
 ```
@@ -56,3 +56,4 @@ Use these Standard Functional Interface (examples out of 43 in `java.util.Functi
 
 * There are "basic" variants of functional interfaces, do not used it with boxed primitives e.g. `LongToIntFunction`.
 * Always annotate your functional interfaces with @FunctionInterface annotation.
+* Do not write methods for APIs that are overloaded and can take multiple functional interface in the same argument (e.g. the `ExecutorService`'s `submit` that can take a `Callable<T>` or `Runnable`
