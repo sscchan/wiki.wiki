@@ -53,3 +53,6 @@ Use these Standard Functional Interface (examples out of 43 in `java.util.Functi
 | Predicate<T> | `boolean test(T t)` | `Collection::isEmpty` |
 | Function<T,R> | `R Apply(T t)` | `Arrays::asList` |
 | Consumer<T> | `void accept (T t)` | `System.out::println` |
+
+* There are "basic" variants of functional interfaces, do not used it with boxed primitives e.g. `LongToIntFunction`.
+* Always annotate your functional interfaces with @FunctionInterface annotation.
