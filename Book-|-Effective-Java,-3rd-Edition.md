@@ -57,3 +57,8 @@ Use these Standard Functional Interface (examples out of 43 in `java.util.Functi
 * There are "basic" variants of functional interfaces, do not used it with boxed primitives e.g. `LongToIntFunction`.
 * Always annotate your functional interfaces with @FunctionInterface annotation.
 * Do not write methods for APIs that are overloaded and can take multiple functional interface in the same argument (e.g. the `ExecutorService`'s `submit` that can take a `Callable<T>` or `Runnable`
+
+### 45: Streams
+* In the absence of explicit types, careful naming of lambda parameters is essential to the readability of stream pipelines.
+* Using helper function is even more important for readability in stream pipelines than in iterative code.
+* Refrain from using stream to process `char` values, as they are vended as `int`s.
