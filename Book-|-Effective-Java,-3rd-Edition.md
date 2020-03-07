@@ -42,3 +42,14 @@ x -> x
 | Unbound | `String::toLowerCase` | `str -> str.toLowerCase()` |
 | Class Constructor | `TreeMap<K,V>::new` | `() -> new TreeMap<K,V>()` |
 | Array Constructor | `int[]::new` | `len > new int[len]` |
+
+### 44: Favor the use of standard function interfaces
+Use these Standard Functional Interface (examples out of 43 in `java.util.Function`):
+
+| Interface | Function Signature | Example |
+|---|---|---|
+| UnaryOperator<T> | `T apply (T t)` | `String::toLowerCase` |
+| BinaryOperator<T> | `T apply (T t1, T t2)` | `BigInteger::add` |
+| Predicate<T> | `boolean test(T t)` | `Collection::isEmpty` |
+| Function<T,R> | `R Apply(T t)` | `Arrays::asList` |
+| Consumer<T> | `void accept (T t)` | `System.out::println` |
