@@ -62,3 +62,16 @@ Use these Standard Functional Interface (examples out of 43 in `java.util.Functi
 * In the absence of explicit types, careful naming of lambda parameters is essential to the readability of stream pipelines.
 * Using helper function is even more important for readability in stream pipelines than in iterative code.
 * Refrain from using stream to process `char` values, as they are vended as `int`s.
+
+### 46: Prefer side-effect-free function in stream
+ * `forEach` operation should only be used for reporting the result of a stream computation, not to perform the computation.
+* It is customary and wise to Statically import all members of Collectors because it make stream pipelines more readable. e.g. `.collect(Collectors.toList();` vs `.collect(toList());`
+
+### 47: Prefer Collection to Stream as a return type
+ * Collection interface provides both `stream` method and is a subtype of `Iterable`
+
+### 48: Use caution when making streams parallel
+ * Rule of thumb to apply parallel stream: # elements in stream * # lines of code executed > 100,000.
+ * Parallelizing stream is unlikely to increase performance if the stream has `limit` intermediate operation or `Stream.iterate`. 
+ * Parallelizing stream is best suited for `ArrayList`, `HashMap`, `HashSet` and `ConurrentHashMap`; `arrays` `int ranges` and `long ranges` as they are cheap to split into subranges for distributing for parallel work.
+ * Parallelizing a stream can lead to poor performance, it can lead to incorrect results when programmer uses mappers, filters and custom supplied functions that fails to adhere to their specification. 
