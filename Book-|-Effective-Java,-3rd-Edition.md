@@ -75,3 +75,13 @@ Use these Standard Functional Interface (examples out of 43 in `java.util.Functi
  * Parallelizing stream is unlikely to increase performance if the stream has `limit` intermediate operation or `Stream.iterate`. 
  * Parallelizing stream is best suited for `ArrayList`, `HashMap`, `HashSet` and `ConurrentHashMap`; `arrays` `int ranges` and `long ranges` as they are cheap to split into subranges for distributing for parallel work.
  * Parallelizing a stream can lead to poor performance, it can lead to incorrect results when programmer uses mappers, filters and custom supplied functions that fails to adhere to their specification. 
+
+## Chapter 8: Methods
+### 49: Check Parameters for Validity
+* Check parameters for validity (non-negative, non-null) to fail-quickly without side-effects to achieve *failure atomicity*.
+* Use Javadoc `@throws` to document exceptions (other then `NullPointerExceptions`) thrown on invalid parameters e.g.
+  * `@throws ArithmeticException if m is <=0`
+*  Use `Objects.requireNonNull`, e.g.
+   * `this.strategy = Objects.requireNonNull(strategy, "strategy")`
+* Non public methods should check parameters using assertions (since you are the only person who's calling these private methods.)
+* For Constructors, it is critical to check validity of constructor parameters to prevent construction of an object that violates its class invariants (properties that are assumed or enforced to be true, such as bounds on object's field values).
