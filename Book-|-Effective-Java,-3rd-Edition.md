@@ -85,3 +85,49 @@ Use these Standard Functional Interface (examples out of 43 in `java.util.Functi
    * `this.strategy = Objects.requireNonNull(strategy, "strategy")`
 * Non public methods should check parameters using assertions (since you are the only person who's calling these private methods.)
 * For Constructors, it is critical to check validity of constructor parameters to prevent construction of an object that violates its class invariants (properties that are assumed or enforced to be true, such as bounds on object's field values).
+
+### 50: Make defensive copies when needed
+* Make defensive copies of each mutable parameters to the constructor and to use those copies to avoid after-the-fact changes.
+* Make the defensive copy, then check for validity. (This avoids a window of vulnerability where a checked-valid value can be swapped to a non-valid value. *Time-of-Check/Time-of-Use* attack)
+* Do not use `clone` method to make copies of a parameters whose type is subclassable by untrusted parties (who could modify `clone` to leak info)
+* Return defensive copies of internal mutable fields.
+
+### 51: Design method signatures carefully
+* Don't go overboard in providing convenience methods.
+* Avoid long parameter lists, aim for 4 or fewer.
+  * Can use static member classes to hold groups of parameters
+  * Can use the builder pattern on a helper object that terminates with `.execute()` call
+  * For parameter types Favors the use of interface (say `Map`) over classes (say `HashMap`)
+  * Prefer two-element enum types over boolean parameters
+
+### 52: Use overloading judiciously
+* Selection amongst overload method is static, whilst selection amongst overridden method is dynamic. 
+* Avoid confusing use of overloading, never export two overloadings with the same number of parameters (use different method name instead).
+
+### 53: Use `varargs` judiciously
+* Use primitives as first parameters (or @NonNull) to ensure that at least 1 argument is passed to the funcion. For Example
+
+   * `int min(int firstArc, int... remainingArgs) {...}`
+
+### 54: Return empty collections or arrays, not null
+ * Use Immutable collection to save allocation / initiation time. e.g. `Collections.emptySet`, `Collections.emptyMap`, 
+
+### 55: Return `Optional` judiciously
+* Optional are similar in spirit to checked exception - make user confront the fat that they may be no values being returned.
+* If fetching default for an optional with `orElse()` is expensive, you can use `orElseGet(Supplier<T>)` that will only be invoked if the default is needed.
+* Container types (such as Collections, arrays, etc) should not be wrapped in optional. Return empty containers instead.
+* Optional variants for primitive exists to reduce cost of unboxing boxed primitives, e.g. `OptionalInt`.
+* DO NOT use optional as the value of a Map.
+
+### 56: Write doc comments for all exposed API elements
+ * Best guide: [How to Write Doc Comments for the Javadoc Tool](https://www.oracle.com/technetwork/java/javase/documentation/index-137868.html)
+ * Precede every exported class, interface, constructor, method and field declaration with a doc comment.
+ * Must document the method's *precondition* (usually implicitly via @throws) and *postcondition*, as well as side-effects.
+* `@param`, `@return`, `@throws` descriptions are not terminated by a fullstop '`.`' by convention
+* `@throws` description should start with `FooException if...`
+* `@implSpec` should be used for classes designed for inheritance to specify a method's implementation requirements.
+* First sentence of each doc comment becomes the summary description of the element.
+* Use third person declarative tense e.g. `returns the number`
+* No two members or constructors should have the same summary description.
+* Be sure to document Enum and ALL its constant values
+* Be sure to document whether a class or static method is threadsafe
