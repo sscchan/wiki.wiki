@@ -12,3 +12,6 @@
 * UDP provides connectionless, unreliable communication.
   * UDP is like teaching a class over TV broadcast - the sender doesn't get acknowledgement or care whether receivers gets it.
   * UDP can be used by a host to request for a service without knowing where the service is located.
+
+## Chapter 5: The Application Layer
+* Application layer is the layer whee requests for layer and services are processed. Each application listens to their respective ports for data.
