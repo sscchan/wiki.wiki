@@ -131,3 +131,71 @@ Use these Standard Functional Interface (examples out of 43 in `java.util.Functi
 * No two members or constructors should have the same summary description.
 * Be sure to document Enum and ALL its constant values
 * Be sure to document whether a class or static method is threadsafe
+
+
+## Chapter 9: General Programming
+### 57: Minimize scope of local variables
+* Declare variable where it is first used.
+* Prefer `for` loops over `while` loops to minimize variable scope. If iterator access is needed, use the following:
+```
+for (Iterator<Element> i = c.interator(); i.hasNext();) {
+  Element e = i.next();
+}
+``` 
+* Keep method small and focused to minimize variable scope.
+
+### 58: Prefer for-each over for loops.
+* Prefer for-each loop over tradition `for` loops. However, they cannot be used in
+  * Destructive Filtering (use `removeIf`)
+  * Transforming (traverse and replace)
+  * Parallel iteration - traversing multiple collection in parallel, needs control fo index to make sure they advance in lockstep
+
+### 59: Know and use libraries
+ * Random Number Genration via `ThreadLocalRandom.nextInt(int)` or `SplittableRandom.nextInt(int)`
+ * Everytime there is a major release of a library, it is worth keeping abreast of the new features and developments.
+
+### 60: Avoid `float` and `double` if exact answer is required
+ * `float` and `double` is bad for monetary calculations because it is impossible to represent 0.1 or other powers of tens in float or double exactly. 
+ * Use bigdecimal, int or long for monetary calculations
+
+### 61: Prefer primitive types to boxed primitives
+ * Every primitives e.g. `int`, `double`, `boolean` has a boxed primitive variant `Integer`, `Double` and `Boolean`.
+ * Two boxed primitive instance can have the same value but different identities. 
+ * Boxed primitives can take on a `null` value
+ * Applying the `==` operator to boxed primitives is always wrong!!!
+
+ ### 62: Avoid strings when other types are more appropriate
+  * Strings are poor substitute for enum types
+  * Strings are poor substitute for aggregate types (multiple components of an entity express as a single string).
+
+### 63: Beware the performance of string concatenation
+ * Using the string concat operator repeatedly to concat *n* string requires quadratic time in *n* due to string being immutable and copying of both content is required.
+
+### 64: Refer objects by their interfaces
+ * Favor the use of interfaces types over classes to refer to object, including the parameters, return values, fields. 
+ * Allows for change in class implementation without extra work. 
+ * If there are no interfaces, use the least specific class in the class hierarchy. 
+
+### 65: Prefer interfaces to reflection
+ * If you have to write program that has to work with lasses unknown at compile time, you should only use reflection only to instantiate object 
+
+### 66: Use Native MEthod judiciously
+ * Java Native Interface (JNI) allows Java program to call native methods written in native programming language such as C or C++
+ * Native memory usage cannot be properly tracked and cleaned up by garbage collectors.
+
+### 67: Optimize judiciously
+ * Strive to write good programs rather than fast ones.
+ * Strive to avoid design decisions that limits performance. 
+ * Us JMH to provide insight into performance of java code. 
+ * Due to the variety of platform, JVM and java version being used, the abstractions provided by Java makes the link between code and performance less direct.
+ 
+ ### 68: Adhere to generally accepted naming convention
+  * Outlined in Java Language Specification
+  * Components should be short (8 or fewer characters), and abbreviations are encouraged `utility` shortened to `util`. 
+  * Class or interface names should avoid abbreviation. 
+  * Constants field (static final field) should be UPPERCASE with _ for space. 
+  * For local variable, abbreviation are permitted.
+  * Instantiable class Iinclude enums) are generally singular noun or noun phrases
+  * Non-instantiable utility classes are often plural nouncs
+  * Interfaces are named like classes, or sometimes ended with -ible or -able
+  * Methods that return a view of a different type of the object is named `asType`, e.g. `asList`. 
