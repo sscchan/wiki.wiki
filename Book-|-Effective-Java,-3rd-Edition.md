@@ -199,3 +199,50 @@ for (Iterator<Element> i = c.interator(); i.hasNext();) {
   * Non-instantiable utility classes are often plural nouncs
   * Interfaces are named like classes, or sometimes ended with -ible or -able
   * Methods that return a view of a different type of the object is named `asType`, e.g. `asList`. 
+
+
+## Chapter 10: Exceptions
+### 69: Use Exception only in exceptional circumstances
+  * Exception should never be used for normal flow control
+  * Placing code inside `try-catch` block inhibits certain optimization that JVM may perform
+  * A well designed API should not force its client to use exceptions for ordinary control flows.
+    * A state-dependent method that can only be invoked only under certain unpredictable conditions should generally have a separate "state-testing" method indicating whether it is appropriate to invoke the state-dependent method.
+
+### 70: Use checked exceptions for recoverable conditions and runtime exception for programming errors
+ * Use checked exceptions for condition from which the caller can reasonably be expected to recover (makes caller use a `try-catch` to deal with expected failure conditions)
+ * Use runtime exception (unchecked exception) to indicate programming errors e.g. *precondition violations* 
+ * If it isn't clear whether recovery is possible, you should probaby use an unchecked exception.
+ * By convention, Errors are reserved for the JVM.
+ * Checked exceptions are expected to be recoverable, as such, it is important to augment the exception with methods that will provide information to help recover from the recoverable circumstances
+ 
+### 71: Avoid unnecessary use of Checked Exception
+ * Methods using checked exception cannot directly be used in `Streams`
+ * Checked exception should only be used when a) Prevented by proper use of the API, and b) programmer using the API can properly take action to recover 
+ * Easiest way to avoid checked exception is to return `optional` of something
+
+### 72: Favor the use of standard Exceptions
+* Convention is that if caller passes `null` to a non-nullable parameter, `NullPointerException` should be thrown instead of `IllegalArgumentException`.
+* In ambiguous situation, thorw `IllegalStateException` if no argument passed would have worked, and throw `IllegalArgumentException` otherwise.
+
+### 73: Throw exceptions appropriate to the abstraction
+  * Higher layers should catch lower-level exception and translate it to an exception that can be explained in terms of the higher-level abstraction. 
+  * Use exception chaining to provide information on the lower level failures, e.g. `throw new HigherLevelException(lowerLevelException);`
+
+### 74: Document all exceptions thrown by each method
+  * Always declare checked exception individually, not the superclass of multiple exceptions. Then document each of them individually.
+  * Do not use `@throws` for unchecked exceptions
+  * If the same exception is thrown by many different method of the class, document the exception in the Class as oppose to each method
+
+### 75: Include failure-capture information ini detail messages
+ * Detail message of an exception should contain the values of all parameters and field that contribute to the exception.
+ * Force the provision of failure-capture information by baking them as constructor arguments
+
+### 76: Strive for failure atomicity
+ * A failed method invocation should leave the object in the state that it was in prior to the invocation. (failure atomic)
+ * Check parameters for validity prior to performing the operation
+ * Order computation operations to fail before any modification operation
+ * Copy a temporary object and make modification to the copy. Only copying it to the "real" location once the operation is complete.
+ * Write failure-recovery code to roll back the object to it's original state
+
+ ### 77: Don't Ignore Exceptions
+ * If you are ignoring an exception, the catch block should contain a comment explaining why it is appropriate to do so, and the exception variable should be named `ignored` e.g. `catch (SomeException ignored)`
