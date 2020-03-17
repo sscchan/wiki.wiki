@@ -1,3 +1,15 @@
+## Chapter 6: Enums & Annotations
+### 34: USe `enums` instead of `int` constants
+* enum type is a type whose legal values consist of a fix set of constants
+* Java enums are classes that export one instance for each enumeration constant via a public static final field. 
+* You can add or reorder constants in an enum type without recompiling clients.
+* You can add method and fields to an enum type.
+* To associated data with enum constants, declare instance field and write a constructor that takes the data and stores it in the fields.
+* Unless you have a compelling reason to expose an enum method to its clients, declare it private or package-private
+* If an enum is generally useful, it should be a top-level class.
+* If an enum is useful within the class or package in which the enum is defined, implement it as a private or package-private method. 
+* To associate different behavior with each enum constant, declare an abstract apply method and override with a concrete method for each constant in a constant-specific class body.
+
 ## Chapter 7: Lambdas & Streams
 ### 42: Prefer Lambda to Anonymous Classes
 Use Lambda:
