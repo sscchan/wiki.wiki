@@ -1,6 +1,7 @@
 ## Chapter 6: Enums & Annotations
-### 34: USe `enums` instead of `int` constants
+### 34: Use `enums` instead of `int` constants
 * enum type is a type whose legal values consist of a fix set of constants
+* Use enums any time you need a set of constants whose members are known at compile time
 * Java enums are classes that export one instance for each enumeration constant via a public static final field. 
 * You can add or reorder constants in an enum type without recompiling clients.
 * You can add method and fields to an enum type.
@@ -9,6 +10,61 @@
 * If an enum is generally useful, it should be a top-level class.
 * If an enum is useful within the class or package in which the enum is defined, implement it as a private or package-private method. 
 * To associate different behavior with each enum constant, declare an abstract apply method and override with a concrete method for each constant in a constant-specific class body.
+* Use constant-specific method implementaion instead of switch-case statments
+* Switches on enum are good for augmenting enum types with constant-specific behavior 
+
+### 35: Use instance fields instead of ordinals
+* `ordinal()` method in enum returns the numerical position of each enum constant
+* never derive a value associated with an enum from its ordinal - store it in an instant field instead via the constructor. e.g. `Foo(55)` 
+
+### 36: Use `EnumSet` instead of bit fields (100110) fields with flags
+* Bit field are limited to its underlying type for size (32 bit `int` or 64 bit `long`).
+* `EnumSet` is represented as a bit vector internally
+* Just because an enumerated tpe will be used in sets, there is no reason to represent it with bit fields.
+
+### 37: Use `EnumMap` instead of ordinal indexing
+* via `new EnumMap<MyEnum.class>`, where the keys of the map are Enum values of `MyEnum.class`
+* Do not use ordinal to index into arrays
+* For multi-dimension relationship use nested enum maps `EnumMap<..., EnumMap<...,...>>`
+
+### 38: Emulate extensible enums with interface
+* Enum as a language construct cannot be extented.
+* Enum can have constant specific method implementing the interface. eg.
+```
+public interface Operation {
+  double apply (double x, double y);
+}
+
+public enum myOperation implements Operation {
+  PLUS("+") {
+    public double apply (double x, double y) {
+      return x + y;
+    }
+  }
+}
+```
+* You can emulate extensible enum type by writing an interface to accompany a basic enum type that implements the interface. This will allow clients to write their own enums that implements the interface. These instances can then be used wherever the base enum types is used as long as the API uses he interface,
+
+### 39: Use annotations to naming patterns
+* Naming patterns are special patterns in names that indicate something deserves special treatment. e.g. test* method names for JUnit to denote the method is designated for JUnit to test on. 
+* Use annotation in preference to naming patterns, as it can 
+  * Avoid typos
+  * Provide parameter values
+  * Improve clarity
+* All programmer should use the predefined annotation provided by Java
+
+### 40: Consistently use the override annottaion
+* Used in method declaration indicate overrides of a supertype.
+* Stop accidental method overloading instead of overriding. 
+* IDE can pick up on unintentional overriding if you use it `@override` consistently
+* Good idea to use override on interface with default methods.
+* Use override on an interface to avoid accidentally adding a new method.
+
+### 41: Use marker interface to define types
+* A marker interface is an interface that contains no method declaration, e.g. `Serializable`
+* Allows for detection of incorrectly passed arguments based on the interface type at compile-time
+* Ask yourself; Might I wnt to write one or more methods that accept only objects that has dis marking? If so, use marker interface
+* Otherwise use a marker annotation.
 
 ## Chapter 7: Lambdas & Streams
 ### 42: Prefer Lambda to Anonymous Classes
