@@ -4,6 +4,8 @@
 * Fakes have working implementations, but take some shortcut (e.g., InMemoryDatabase).
 * Stubs provide canned answers to calls made during a test.
 * Mocks have expectations which form a specification of the calls they do and do not receive.
+* Test Driver is similar to a Mock, but calls the module/component under test instead of being called.
+
 
 ## Performance Testing:
 
