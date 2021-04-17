@@ -1,3 +1,10 @@
+## Classification of Tests:
+* Unit test: is the method fulfilling its contract?
+* Small integration test: Can two classes interact with each other?
+* Medium integration test: Is a class interacting properly with all its dependencies? Does it anticipate and handle errors correctly? Are the needed functions exposed on an API/GUI?
+* Sub-system test: Can two sub-systems interact with each other? Does one of them anticipate all errors of the other and does it deal with them appropriately?
+* System test: Does the entire system behave as expected?
+
 ## Unit / Functional Testing Terminology:
 * Test Double is a generic term for any test object that replaces a production object.
 * Dummy objects are passed around but not actually used. They are usually fillers for parameter lists.
