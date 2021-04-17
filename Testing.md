@@ -15,3 +15,7 @@ Performance testing involves determining the following product / system characte
 * Capacity - is the infrastructure sized adequately
 * Scalability - can the system grow to handle future volumes
 * Stability - does the system behave correctly under load
+
+## Test Coverage
+
+* Every "if" has an "else" code path that needs to be tested, some else statements happens to be invisible.
